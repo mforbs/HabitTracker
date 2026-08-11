@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo *)",
+      "Bash(mkdir -p /Users/maxforbes/Documents/Projects/Personal/HabitTracker/components)",
+      "Bash(npx tsc *)",
+      "Bash(xargs -I{} sh -c 'echo ==={}===; cat {}')",
+      "Bash(node scripts/generate-achievement-badges.js)",
+      "Bash(rm -rf /tmp/habittracker-export-check)",
+      "Bash(node -e ' *)"
+    ],
+    "additionalDirectories": [
+      "/Users/maxforbes/Documents/Projects/Personal/HabitTracker",
+      "/private/tmp/habittracker-export-check",
+      "/tmp"
+    ]
+  }
+}
